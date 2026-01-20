@@ -1,0 +1,99 @@
+[20-Jan-2026 03:55:59 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:55:59 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:55:59 UTC] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:55:59 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:55:59 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:55:59 UTC] PHP Warning:  include(): Failed opening '../includes/db.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:55:59 UTC] PHP Warning:  Undefined variable $pdo in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:55:59 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/csdlmhrl/public_html/kgvslatehar.in/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:01 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:01 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:01 UTC] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:01 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:01 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:01 UTC] PHP Warning:  include(): Failed opening '../includes/db.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:01 UTC] PHP Warning:  Undefined variable $pdo in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:01 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/csdlmhrl/public_html/kgvslatehar.in/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:03 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:03 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:03 UTC] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:03 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:03 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:03 UTC] PHP Warning:  include(): Failed opening '../includes/db.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:03 UTC] PHP Warning:  Undefined variable $pdo in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:03 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/csdlmhrl/public_html/kgvslatehar.in/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:08 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:08 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:08 UTC] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:08 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:08 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:08 UTC] PHP Warning:  include(): Failed opening '../includes/db.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:08 UTC] PHP Warning:  Undefined variable $pdo in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:08 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/csdlmhrl/public_html/kgvslatehar.in/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:09 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:09 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:09 UTC] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:09 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:09 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:09 UTC] PHP Warning:  include(): Failed opening '../includes/db.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:09 UTC] PHP Warning:  Undefined variable $pdo in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/csdlmhrl/public_html/kgvslatehar.in/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:09 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:09 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:09 UTC] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:09 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:09 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:09 UTC] PHP Warning:  include(): Failed opening '../includes/db.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:09 UTC] PHP Warning:  Undefined variable $pdo in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/csdlmhrl/public_html/kgvslatehar.in/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:56 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:56 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:56 UTC] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:56 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:56 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:56 UTC] PHP Warning:  include(): Failed opening '../includes/db.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:56 UTC] PHP Warning:  Undefined variable $pdo in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:56 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/csdlmhrl/public_html/kgvslatehar.in/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:57 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:57 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:57 UTC] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:57 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:57 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:57 UTC] PHP Warning:  include(): Failed opening '../includes/db.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:57 UTC] PHP Warning:  Undefined variable $pdo in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:57 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/csdlmhrl/public_html/kgvslatehar.in/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:58 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:58 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:58 UTC] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 2
+[20-Jan-2026 03:56:58 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:58 UTC] PHP Warning:  include(../includes/db.php): Failed to open stream: No such file or directory in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:58 UTC] PHP Warning:  include(): Failed opening '../includes/db.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 3
+[20-Jan-2026 03:56:58 UTC] PHP Warning:  Undefined variable $pdo in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
+[20-Jan-2026 03:56:58 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/csdlmhrl/public_html/kgvslatehar.in/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/csdlmhrl/public_html/kgvslatehar.in/index.php on line 6
